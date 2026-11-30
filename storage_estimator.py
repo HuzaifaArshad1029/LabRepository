@@ -18,4 +18,6 @@ print("Approx. total storage (GB) : ",total_gb)
 print("Ideal transfer time (seconds) : ", transfer_seconds)
 print("Ideal transfer time (minutes) : ", transfer_minutes)
 print("First Change")
+print(f"Estimated storage in GB: {total_mb / 1024:.2f} GB")
+
 #Changing the code by adding print statement
